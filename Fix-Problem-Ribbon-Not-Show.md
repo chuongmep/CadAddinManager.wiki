@@ -5,4 +5,5 @@
 2.At tab profiles, select first profile default and click reset.
 
 ![acad_bQe7GL2xDS](https://user-images.githubusercontent.com/31106432/208338567-a0193afa-acc9-45e5-87ab-2efe35160ce2.png)
+
 3. Open Again Autocad.
