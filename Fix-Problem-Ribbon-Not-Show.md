@@ -1,4 +1,10 @@
-1. Go To Option from Autocad by command `op`
+# First At all, let try with this command 
+- command : `INITADDINMANAGER` and then enter.
+- Review again your ribbon 👌.
+
+Another way if problem still occur 😢:
+
+1. Go To Option from AutoCAD by command `op`
 
 ![image](https://user-images.githubusercontent.com/31106432/208338643-bdca7959-eeb8-438e-a32e-e07f85e4d900.png)
 
