@@ -1,6 +1,12 @@
 # First At all, let try with this command 
 - command : `INITADDINMANAGER` and then enter.
+
+![image](https://github.com/chuongmep/CadAddinManager/assets/31106432/8eb59288-4ed9-449d-b042-6e9cb95c239a)
+
 - Review again your ribbon 👌.
+
+![image](https://github.com/chuongmep/CadAddinManager/assets/31106432/0bb0598b-9e88-49d9-9577-5d9f674500a1)
+
 
 Another way if problem still occur 😢:
 
